@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Deimer Andrés Corrales Quevedo
+Fecha:19/05/2026
+Nombre de la rama:deimer_andres_corrales_quevedo
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,12 @@ En tu respuesta menciona al menos dos de estas ideas:
 - lenguaje claro
 - transparencia
 
-Respuesta:
+Respuesta:Una comunidad necesita herramientas digitales eficientes porque estas actúan 
+como puentes para fortalecer la participación ciudadana, permitiendo que cada voz 
+sea escuchada en la toma de decisiones colectivas. Al publicar información clara y 
+veraz, se establece una barrera contra la prevención de desinformación, evitando 
+que rumores o datos falsos fracturen la armonía del grupo. Además, el uso responsable 
+de estas plataformas fomenta una convivencia digital basada en el respeto y la 
+empatía, lo que a su vez construye una sólida confianza comunitaria. En última 
+instancia, responder con responsabilidad a las propuestas ciudadanas transforma la 
+tecnología en un motor de cambio social y paz local.

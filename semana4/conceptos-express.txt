@@ -1,47 +1,47 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:Deimer Andrés Corrales Quevedo
+Fecha:19/05/2026
+Nombre de la rama:deimer_andres_corrales_quevedo
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
 
-Respuesta:
+Respuesta:es un entorno de trabajo (Framework) Node.js diseñado para facilitar la creacion de aplicaciones web y APis de forma rapida y sencilla.
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
 
-Respuesta:
+Respuesta:la diferencia fumdamental es que Node.js es el entorno de ejecucion mientras que express es una herramienta que se instala y corre encima de Node.js
 
 3. ¿Qué hace el comando npm install express?
 
-Respuesta:
+Respuesta: sirve para descargar e instalar la librería de Express en tu proyecto, guardándola en la carpeta node_modules para que puedas usarla en tu código.
 
 4. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta:es el comando que pone en marcha el servidor; ejecuta el archivo principal de tu aplicación para que empiece a escuchar peticiones.
 
 5. ¿Qué es una ruta en Express?
 
-Respuesta:
+Respuesta:es una dirección o URL específica dentro de tu servidor que decide cómo debe responder la aplicación ante una solicitud del usuario.
 
 6. ¿Para qué usamos una ruta GET?
 
-Respuesta:
+Respuesta:la usamos principalmente para pedir o consultar datos al servidor, como cuando entras a una página para leer su contenido.
 
 7. ¿Para qué usamos una ruta POST?
 
-Respuesta:
+Respuesta:se utiliza para enviar información nueva al servidor, por ejemplo, cuando llenas un formulario de registro o mandas un mensaje.
 
 8. ¿Qué significa req en una ruta?
 
-Respuesta:
+Respuesta:viene de "request" y es un objeto que contiene toda la información que el cliente (usuario) le envía al servidor.
 
 9. ¿Qué significa res en una ruta?
 
-Respuesta:
+Respuesta:viene de "response" y es el objeto que usamos para enviarle la respuesta de vuelta al usuario, ya sea un texto, una página o un error.
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
 
-Respuesta:
+Respuesta: sirve como la base para crear plataformas locales donde la gente pueda compartir noticias, reportar problemas del barrio o gestionar recursos comunes de forma digital y organizada.
